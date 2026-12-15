@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Nafsiya Doddamani! 👋
 
-<!--
-**nafsiyadoddamani/nafsiyadoddamani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💜 BCA Final Year Student | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about technology, programming, cybersecurity, and building practical projects. I enjoy learning new technologies and exploring creative solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+
+- 🎓 BCA Final Year Student
+- 🔐 Interested in Cybersecurity and Ethical Hacking
+- 💻 Exploring Python, Java and Web Development
+- 🏆 Hackathon Winner
+- 🚩 CTF Participant
+- 🌱 Always learning and improving my technical skills
+- 💼 Open to Internships and Opportunities
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- Python
+- JavaScript
+- C++
+
+**Web Technologies**
+- HTML
+- CSS
+
+**Core Subjects**
+- Database Management Systems (DBMS)
+- Data Structures
+- Cryptography
+
+### 🚀 My Projects
+
+**1. Customer Review Insights**
+- Hackathon project.
+- Focused on customer review insights.
+
+**2. Student Academy Prediction**
+- Machine Learning project.
+- Focused on student-related prediction.
+
+### 🏆 Achievements
+
+- 🥇 Hackathon Winner
+- 🚩 Participated in CTF
+- 👩‍💼 Served as Class Representative for 3 years
+- 📚 Completed two academic projects
+
+### 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/)
+- GitHub: [My GitHub Profile](https://github.com/nafsiyadoddamani)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories.
